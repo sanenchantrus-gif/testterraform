@@ -14,6 +14,8 @@ resource "aws_secretsmanager_secret" "hashiconf_db_password" {
 kms_key_id = "aws/secretsmanager"
 }
 
+
+
 # Write-only secret version with version counter for rotation
 resource "aws_secretsmanager_secret_version" "hashiconf_db_password" {
   secret_id                = aws_secretsmanager_secret.hashiconf_db_password.id
